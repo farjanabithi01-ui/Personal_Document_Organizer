@@ -1,0 +1,184 @@
+﻿@model P_DocumnetOrganizer.Login
+
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="login-page">
+    <div class="login-card">
+
+        <div class="login-heading">
+            <div class="login-icon">
+                <i class="bi bi-folder2-open"></i>
+            </div>
+
+            <h2>Welcome Back!</h2>
+            <p>Login to access your DocuVault account.</p>
+        </div>
+
+        <form asp-controller="Account"
+              asp-action="Login"
+              method="post">
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label">
+                    Email Address
+                </label>
+
+                <input asp-for="Email"
+                       class="form-control"
+                       placeholder="example@email.com" />
+
+                <span asp-validation-for="Email"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Password" class="form-label">
+                    Password
+                </label>
+
+                <input asp-for="Password"
+                       class="form-control"
+                       placeholder="Enter your password" />
+
+                <span asp-validation-for="Password"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="remember-section mb-4">
+                <label class="remember-label">
+                    <input asp-for="RememberMe" />
+                    Remember Me
+                </label>
+            </div>
+
+            <button type="submit" class="login-submit">
+                Login
+                <i class="bi bi-arrow-right"></i>
+            </button>
+
+            <div class="register-link">
+                Don't have an account?
+                <a asp-controller="Account" asp-action="Register">
+                    Create Account
+                </a>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<style>
+    .login-page {
+        min-height: 85vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 15px;
+        background: #f7f9fc;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 460px;
+        background: white;
+        padding: 40px;
+        border-radius: 18px;
+        box-shadow: 0 8px 35px rgba(0,0,0,0.07);
+    }
+
+    .login-heading {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .login-icon {
+        width: 60px;
+        height: 60px;
+        background: #eaf0ff;
+        color: #3157c8;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 27px;
+        margin: 0 auto 18px;
+    }
+
+    .login-heading h2 {
+        font-size: 25px;
+        font-weight: 700;
+        color: #172554;
+    }
+
+    .login-heading p {
+        color: #718096;
+        font-size: 14px;
+    }
+
+    .login-card .form-label {
+        font-weight: 600;
+        font-size: 14px;
+        color: #334155;
+    }
+
+    .login-card .form-control {
+        padding: 12px 14px;
+        border: 1px solid #dce2ec;
+        border-radius: 9px;
+    }
+
+        .login-card .form-control:focus {
+            border-color: #3157c8;
+            box-shadow: 0 0 0 3px rgba(49,87,200,0.1);
+        }
+
+    .remember-label {
+        font-size: 14px;
+        color: #64748b;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .login-submit {
+        width: 100%;
+        padding: 13px;
+        background: #3157c8;
+        color: white;
+        border: none;
+        border-radius: 9px;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+        .login-submit:hover {
+            background: #2445a8;
+        }
+
+        .login-submit i {
+            margin-left: 7px;
+        }
+
+    .register-link {
+        text-align: center;
+        margin-top: 22px;
+        font-size: 14px;
+        color: #64748b;
+    }
+
+        .register-link a {
+            color: #3157c8;
+            font-weight: 600;
+            text-decoration: none;
+        }
+</style>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

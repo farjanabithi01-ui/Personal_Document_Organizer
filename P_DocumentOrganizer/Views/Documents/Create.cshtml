@@ -1,0 +1,126 @@
+﻿@{
+    ViewData["Title"] = "Upload Document";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+
+            <h2 class="fw-bold mb-2">Upload Document</h2>
+
+            <p class="text-muted mb-4">
+                Upload and organize your personal documents.
+            </p>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+
+                    <form asp-action="Create"
+                          method="post"
+                          enctype="multipart/form-data">
+
+                        <div asp-validation-summary="All"
+                             class="text-danger mb-3">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">
+                                Document Title
+                            </label>
+
+                            <input type="text"
+                                   name="title"
+                                   class="form-control"
+                                   placeholder="Enter document title"
+                                   required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">
+                                Description
+                            </label>
+
+                            <textarea name="description"
+                                      class="form-control"
+                                      rows="3"
+                                      placeholder="Write a short description..."></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">
+                                Category
+                            </label>
+
+                            <select name="categoryId"
+                                    class="form-select">
+
+                                <option value="">
+                                    Select a category
+                                </option>
+
+                                @foreach (var category in (IEnumerable<Microsoft.AspNetCore.Mvc.Rendering.SelectListItem>)ViewBag.Categories)
+                                {
+                                    <option value="@category.Value">
+                                        @category.Text
+                                    </option>
+                                }
+
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">
+                                Choose Document
+                            </label>
+
+                            <input type="file"
+                                   name="file"
+                                   class="form-control"
+                                   accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
+                                   required />
+
+                            <small class="text-muted">
+                                Allowed: PDF, DOC, DOCX, JPG, JPEG, PNG.
+                                Maximum size: 10 MB.
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Expiry Date</label>
+                            <input type="date"
+                                   name="ExpiryDate"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Notes</label>
+                            <textarea name="Notes"
+                                      class="form-control"
+                                      rows="3"
+                                      maxlength="500"
+                                      placeholder="Optional expiry information"></textarea>
+                        </div>
+
+                        <div class="d-flex gap-2">
+
+                            <button type="submit"
+                                    class="btn btn-primary">
+                                <i class="bi bi-cloud-arrow-up me-1"></i>
+                                Upload Document
+                            </button>
+
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary">
+                                Cancel
+                            </a>
+
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

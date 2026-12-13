@@ -1,0 +1,802 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="document-home">
+
+    <!-- HERO SECTION -->
+    <section class="home-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                <i class="bi bi-folder2-open"></i>
+                PERSONAL DOCUMENT ORGANIZER
+            </span>
+
+            <h1>
+                Your documents,
+                <span>perfectly organized.</span>
+            </h1>
+
+            <p>
+                Store, manage, search and access all your important
+                personal documents securely from one simple place.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#" class="hero-primary-btn">
+                    <i class="bi bi-cloud-arrow-up"></i>
+                    Upload Document
+                </a>
+
+                <a href="#" class="hero-secondary-btn">
+                    <i class="bi bi-folder"></i>
+                    Explore Documents
+                </a>
+
+            </div>
+
+            <div class="hero-trust">
+                <i class="bi bi-shield-check"></i>
+                Your personal documents, safe and organized.
+            </div>
+
+        </div>
+
+
+        <!-- DOCUMENT PREVIEW -->
+        <div class="hero-visual">
+
+            <div class="document-preview">
+
+                <div class="preview-header">
+
+                    <div class="preview-title">
+                        <i class="bi bi-folder-fill"></i>
+                        My Documents
+                    </div>
+
+                    <i class="bi bi-three-dots"></i>
+
+                </div>
+
+                <div class="preview-search">
+                    <i class="bi bi-search"></i>
+                    <span>Search your documents...</span>
+                </div>
+
+                <div class="preview-files">
+
+                    <div class="preview-file">
+
+                        <div class="file-icon pdf">
+                            <i class="bi bi-file-earmark-pdf"></i>
+                        </div>
+
+                        <div class="file-info">
+                            <strong>Academic Certificate</strong>
+                            <small>PDF · 2.4 MB</small>
+                        </div>
+
+                        <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+
+                    <div class="preview-file">
+
+                        <div class="file-icon image">
+                            <i class="bi bi-file-earmark-image"></i>
+                        </div>
+
+                        <div class="file-info">
+                            <strong>Profile Document</strong>
+                            <small>JPG · 1.8 MB</small>
+                        </div>
+
+                        <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+
+                    <div class="preview-file">
+
+                        <div class="file-icon doc">
+                            <i class="bi bi-file-earmark-word"></i>
+                        </div>
+
+                        <div class="file-info">
+                            <strong>Project Report</strong>
+                            <small>DOCX · 3.1 MB</small>
+                        </div>
+
+                        <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="preview-footer">
+                    <i class="bi bi-check-circle-fill"></i>
+                    All documents organized
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="home-features">
+
+        <div class="section-heading">
+
+            <span>WHY DOCUVAULT?</span>
+
+            <h2>
+                Everything you need to manage your documents.
+            </h2>
+
+            <p>
+                Simple and powerful tools to keep your important
+                documents organized, accessible and secure.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-cloud-arrow-up"></i>
+                </div>
+
+                <h3>Easy Upload</h3>
+
+                <p>
+                    Upload PDF, DOCX, JPG and PNG documents
+                    quickly and keep everything in one place.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-search"></i>
+                </div>
+
+                <h3>Quick Search</h3>
+
+                <p>
+                    Find your documents easily by searching
+                    their names, categories and file types.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-shield-lock"></i>
+                </div>
+
+                <h3>Secure Storage</h3>
+
+                <p>
+                    Keep your personal documents protected
+                    with secure access and management.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-grid"></i>
+                </div>
+
+                <h3>Stay Organized</h3>
+
+                <p>
+                    Organize your documents into categories
+                    such as Academic, Personal and Projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="home-cta">
+
+        <div class="cta-content">
+
+            <div class="cta-icon">
+                <i class="bi bi-folder-check"></i>
+            </div>
+
+            <div>
+                <h2>Your documents deserve a better home.</h2>
+
+                <p>
+                    Start building your personal digital document library.
+                </p>
+            </div>
+
+        </div>
+
+        <a href="#" class="cta-button">
+            Get Started
+            <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </section>
+
+</div>
+
+
+<!-- =====================================================
+     HOME PAGE CSS
+     ===================================================== -->
+
+<style>
+
+    /* GENERAL */
+
+    .document-home {
+        min-height: calc(100vh - 64px);
+        background: #f8fafc;
+        color: #1e293b;
+        overflow: hidden;
+    }
+
+
+    /* HERO SECTION */
+
+    .home-hero {
+        max-width: 1250px;
+        margin: auto;
+        padding: 85px 35px 90px;
+        display: grid;
+        grid-template-columns: 1fr 0.9fr;
+        align-items: center;
+        gap: 65px;
+    }
+
+
+    .hero-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 13px;
+        margin-bottom: 22px;
+        color: #2563eb;
+        background: #eff6ff;
+        border-radius: 30px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+
+    .hero-content h1 {
+        max-width: 600px;
+        margin: 0;
+        color: #0f172a;
+        font-size: 53px;
+        font-weight: 800;
+        line-height: 1.12;
+        letter-spacing: -2px;
+    }
+
+
+        .hero-content h1 span {
+            display: block;
+            color: #2563eb;
+        }
+
+
+    .hero-content > p {
+        max-width: 520px;
+        margin: 22px 0 28px;
+        color: #64748b;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+
+    /* HERO BUTTONS */
+
+    .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 13px 20px;
+        border-radius: 9px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        transition: 0.25s ease;
+    }
+
+
+    .hero-primary-btn {
+        color: white;
+        background: #2563eb;
+        border: 1px solid #2563eb;
+    }
+
+
+        .hero-primary-btn:hover {
+            color: white;
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+
+    .hero-secondary-btn {
+        color: #334155;
+        background: white;
+        border: 1px solid #e2e8f0;
+    }
+
+
+        .hero-secondary-btn:hover {
+            color: #2563eb;
+            border-color: #93c5fd;
+            transform: translateY(-2px);
+        }
+
+
+    .hero-trust {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 27px;
+        color: #64748b;
+        font-size: 12px;
+    }
+
+
+        .hero-trust i {
+            color: #16a34a;
+            font-size: 16px;
+        }
+
+
+    /* DOCUMENT PREVIEW */
+
+    .hero-visual {
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .document-preview {
+        width: 100%;
+        max-width: 470px;
+        padding: 24px;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        box-shadow: 0 25px 65px rgba(15, 23, 42, 0.09);
+    }
+
+
+    .preview-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        color: #94a3b8;
+    }
+
+
+    .preview-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #1e293b;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+
+        .preview-title i {
+            color: #2563eb;
+        }
+
+
+    .preview-search {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 14px;
+        margin-bottom: 15px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 9px;
+        color: #94a3b8;
+        font-size: 13px;
+    }
+
+
+    .preview-files {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+
+    .preview-file {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+        border-radius: 10px;
+        transition: 0.2s ease;
+    }
+
+
+        .preview-file:hover {
+            background: #f8fafc;
+        }
+
+
+    .file-icon {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        font-size: 19px;
+    }
+
+
+        .file-icon.pdf {
+            color: #dc2626;
+            background: #fef2f2;
+        }
+
+
+        .file-icon.image {
+            color: #7c3aed;
+            background: #f5f3ff;
+        }
+
+
+        .file-icon.doc {
+            color: #2563eb;
+            background: #eff6ff;
+        }
+
+
+    .file-info {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+    }
+
+
+        .file-info strong {
+            color: #334155;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+
+        .file-info small {
+            margin-top: 4px;
+            color: #94a3b8;
+            font-size: 11px;
+        }
+
+
+    .preview-file > i {
+        color: #94a3b8;
+    }
+
+
+    .preview-footer {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 18px;
+        padding-top: 15px;
+        border-top: 1px solid #f1f5f9;
+        color: #16a34a;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+
+    /* FEATURES SECTION */
+
+    .home-features {
+        max-width: 1250px;
+        margin: auto;
+        padding: 35px 35px 90px;
+    }
+
+
+    .section-heading {
+        max-width: 650px;
+        margin-bottom: 35px;
+    }
+
+
+        .section-heading > span {
+            color: #2563eb;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.3px;
+        }
+
+
+        .section-heading h2 {
+            margin: 10px 0;
+            color: #0f172a;
+            font-size: 30px;
+            font-weight: 750;
+            line-height: 1.3;
+        }
+
+
+        .section-heading p {
+            margin: 0;
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+
+    /* FEATURE CARDS */
+
+    .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+
+
+    .feature-card {
+        padding: 25px 22px;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 13px;
+        transition: 0.25s ease;
+    }
+
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #bfdbfe;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+        }
+
+
+    .feature-icon {
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+        color: #2563eb;
+        background: #eff6ff;
+        border-radius: 11px;
+        font-size: 20px;
+    }
+
+
+    .feature-card h3 {
+        margin: 0 0 9px;
+        color: #1e293b;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+
+    .feature-card p {
+        margin: 0;
+        color: #64748b;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* CALL TO ACTION */
+
+    .home-cta {
+        max-width: 1180px;
+        margin: 0 auto 65px;
+        padding: 27px 32px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        background: #0f172a;
+        border-radius: 16px;
+    }
+
+
+    .cta-content {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+
+    .cta-icon {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        background: #2563eb;
+        border-radius: 11px;
+        font-size: 20px;
+    }
+
+
+    .home-cta h2 {
+        margin: 0 0 6px;
+        color: white;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+
+    .home-cta p {
+        margin: 0;
+        color: #94a3b8;
+        font-size: 13px;
+    }
+
+
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 12px 18px;
+        color: white;
+        background: #2563eb;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: 0.2s ease;
+    }
+
+
+        .cta-button:hover {
+            color: white;
+            background: #1d4ed8;
+        }
+
+
+    /* TABLET RESPONSIVE */
+
+    @@media (max-width: 992px) {
+
+        .home-hero {
+            grid-template-columns: 1fr;
+            gap: 45px;
+            padding-top: 65px;
+        }
+
+        .hero-content {
+            text-align: center;
+        }
+
+            .hero-content > p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+        .hero-actions,
+        .hero-trust {
+            justify-content: center;
+        }
+
+        .feature-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+
+    /* MOBILE RESPONSIVE */
+
+    @@media (max-width: 576px) {
+
+        .home-hero {
+            padding: 50px 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 37px;
+            letter-spacing: -1.2px;
+        }
+
+        .hero-content > p {
+            font-size: 14px;
+        }
+
+        .hero-actions {
+            flex-direction: column;
+        }
+
+        .hero-primary-btn,
+        .hero-secondary-btn {
+            width: 100%;
+        }
+
+        .document-preview {
+            padding: 17px;
+        }
+
+        .home-features {
+            padding: 25px 20px 60px;
+        }
+
+        .section-heading h2 {
+            font-size: 25px;
+        }
+
+        .feature-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .home-cta {
+            margin: 0 20px 40px;
+            padding: 23px;
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .cta-content {
+            align-items: flex-start;
+        }
+
+        .home-cta h2 {
+            font-size: 15px;
+        }
+
+        .cta-button {
+            width: 100%;
+        }
+    }
+
+</style>

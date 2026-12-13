@@ -1,0 +1,40 @@
+﻿@model Microsoft.AspNetCore.Identity.IdentityUser
+
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+<div class="container mt-4">
+    <h2>My Profile</h2>
+    <hr />
+
+    <div class="card shadow-sm p-4" style="max-width: 600px;">
+        <div class="mb-3">
+            <strong>Username:</strong>
+            <p>@Model.UserName</p>
+        </div>
+
+        <div class="mb-3">
+            <strong>Email:</strong>
+            <p>@Model.Email</p>
+        </div>
+
+        <a asp-controller="Profile"
+           asp-action="Edit"
+           class="btn btn-primary">
+            Edit Profile
+        </a>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["Success"]
+            </div>
+        }
+
+        <a asp-controller="Home" asp-action="Index"
+           class="btn btn-secondary">
+            Back to Home
+        </a>
+    </div>
+</div>
